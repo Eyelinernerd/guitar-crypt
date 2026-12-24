@@ -1,0 +1,43 @@
+/* Guitar Crypt ADHD-friendly, additive lesson focus controls. */
+.gc-adhd-focus {
+  display: grid;
+  gap: .65rem;
+  margin: .75rem 0;
+  padding: .85rem;
+  border: 1px solid #59405f;
+  border-radius: 14px;
+  background: #100e15;
+}
+.gc-focus-intro { margin: 0; color: #f5eff9; }
+.gc-focus-intro span { color: #b7aabd; }
+.gc-focus-controls { display: flex; flex-wrap: wrap; gap: .55rem; }
+.gc-focus-controls button {
+  min-width: 6.25rem;
+  min-height: 44px;
+  padding: .55rem .8rem;
+}
+.gc-focus-controls button:disabled { opacity: .55; cursor: not-allowed; }
+.gc-focus-controls .gc-focus-all { border-color: #765287; }
+.gc-focus-progress-wrap { display: grid; grid-template-columns: auto minmax(5rem, 1fr); gap: .65rem; align-items: center; }
+.gc-focus-count { color: #f0d28c; font-size: .9rem; font-weight: 700; white-space: nowrap; }
+.gc-focus-progress { width: 100%; height: .7rem; accent-color: #d78cff; }
+.song-lesson ol.steps > li.gc-focus-current { border-radius: 9px; outline: 1px solid #79548a; background: #241b2c; padding-left: .55rem; }
+.gc-focus-sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+@media (max-width: 520px) {
+  .gc-adhd-focus { padding: .7rem; }
+  .gc-focus-controls button { flex: 1 1 7rem; }
+  .gc-focus-progress-wrap { grid-template-columns: 1fr; gap: .25rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gc-adhd-focus, .gc-adhd-focus * { scroll-behavior: auto !important; animation: none !important; transition: none !important; }
+}
